@@ -1,0 +1,25 @@
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# Build directories
+build/
+bin/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment files
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
