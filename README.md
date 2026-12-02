@@ -201,11 +201,12 @@ The application has been compiled and run successfully in a local Windows develo
 
 Software Engineering Undergraduate
 
+
 ### 🔗 Connect With Me
 
-- GitHub
-- LinkedIn
-- Portfolio
+- 💻 [GitHub](https://github.com/hansaneesewwandi)
+- 💼 [LinkedIn](https://linkedin.com/in/hansanee-sewwandi-se/)
+- 🌐 [Portfolio](https://hansaneesewwandi.github.io/hansanee-portfolio/)
 
 ---
 
